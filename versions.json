@@ -1,1 +1,6 @@
-{}
+{
+  "muto_medical": {
+    "version": "1.3.0",
+    "notes": "Fresh wounds reopen, infection risk window, drug side effects and overdose, rest-based healing, configurable zombie bite outcome"
+  }
+}
