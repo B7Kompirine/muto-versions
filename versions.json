@@ -1,6 +1,6 @@
 {
   "muto_medical": {
-    "version": "1.3.1",
-    "notes": "Surgery: the find-the-bleeding game shows its light again; clearer hint."
+    "version": "1.3.2",
+    "notes": "Carry or drag downed/dead players into vehicles, give up in last stand, surgery on yourself and on downed players, examine the dead, minigame fixes"
   }
 }
