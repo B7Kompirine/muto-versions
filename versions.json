@@ -1,6 +1,6 @@
 {
   "muto_medical": {
-    "version": "1.3.2",
-    "notes": "Carry or drag downed/dead players into vehicles, give up in last stand, surgery on yourself and on downed players, examine the dead, minigame fixes"
+    "version": "1.3.3",
+    "notes": "Every hit now lowers the health bar (no more jumping back up), stronger punches, red screen-edge flash on hits and bleeding"
   }
 }
