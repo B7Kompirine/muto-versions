@@ -4,7 +4,7 @@
     "notes": "Melee weapons and fists now damage the boss; new Config.Melee"
   },
   "muto_medical": {
-    "version": "1.3.3",
-    "notes": "Every hit now lowers the health bar (no more jumping back up), stronger punches, red screen-edge flash on hits and bleeding"
+    "version": "1.4.0",
+    "notes": "Wound card now shows packed wounds as packed."
   }
 }
