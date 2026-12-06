@@ -4,8 +4,8 @@
     "notes": "Melee weapons and fists now damage the boss; new Config.Melee"
   },
   "muto_ky_legion": {
-    "version": "1.0.3",
-    "notes": "Patched see-through gaps between torn facades and the inner structure; removed interior filler panels."
+    "version": "1.0.4",
+    "notes": "Torn buildings no longer switch back to the intact model from a distance."
   },
   "muto_medical": {
     "version": "1.4.0",
