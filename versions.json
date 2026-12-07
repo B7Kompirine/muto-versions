@@ -8,7 +8,7 @@
     "notes": "Torn buildings no longer switch back to the intact model from a distance."
   },
   "muto_medical": {
-    "version": "1.4.0",
-    "notes": "Wound card now shows packed wounds as packed."
+    "version": "1.5.0",
+    "notes": "Morphine dependence, withdrawal and naloxone; pneumonia, corpse sickness, frostbite; zombie hits now spread across the body and damage past a disabled limb reaches the torso."
   }
 }
