@@ -1,66 +1,198 @@
 {
   "muto_arac": {
     "version": "1.0.0",
-    "notes": "Initial release."
+    "notes": "Initial release.",
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-12",
+        "notes": "Initial release."
+      }
+    ]
   },
   "muto_arac_atolye": {
     "version": "1.0.0",
-    "notes": "Initial release."
+    "notes": "Initial release.",
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-12",
+        "notes": "Initial release."
+      }
+    ]
   },
   "muto_arac_bagaj": {
     "version": "1.0.0",
-    "notes": "Initial release."
+    "notes": "Initial release.",
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-12",
+        "notes": "Initial release."
+      }
+    ]
   },
   "muto_arac_parca": {
     "version": "1.0.0",
-    "notes": "Initial release."
+    "notes": "Initial release.",
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-12",
+        "notes": "Initial release."
+      }
+    ]
   },
   "muto_arac_sahne": {
     "version": "1.0.0",
-    "notes": "Initial release."
+    "notes": "Initial release.",
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-12",
+        "notes": "Initial release."
+      }
+    ]
   },
   "muto_arac_uretim": {
     "version": "1.0.0",
-    "notes": "Initial release."
+    "notes": "Initial release.",
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-12",
+        "notes": "Initial release."
+      }
+    ]
   },
   "muto_arac_yukseltme": {
     "version": "1.0.0",
-    "notes": "Initial release."
+    "notes": "Initial release.",
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-12",
+        "notes": "Initial release."
+      }
+    ]
   },
   "muto_infection": {
     "version": "1.0.4",
-    "notes": "Updated to the current tested build."
+    "notes": "Updated to the current tested build.",
+    "history": [
+      {
+        "version": "1.0.4",
+        "date": "2026-12-12",
+        "notes": "Updated to the current tested build."
+      }
+    ]
   },
   "muto_kabus": {
     "version": "1.1.0",
-    "notes": "Melee weapons and fists now damage the boss; new Config.Melee"
+    "notes": "Melee weapons and fists now damage the boss; new Config.Melee",
+    "history": [
+      {
+        "version": "1.1.0",
+        "date": "2026-12-05",
+        "notes": "Melee weapons and fists now damage the boss; new Config.Melee"
+      }
+    ]
   },
   "muto_ky_legion": {
     "version": "1.0.4",
-    "notes": "Torn buildings no longer switch back to the intact model from a distance."
+    "notes": "Torn buildings no longer switch back to the intact model from a distance.",
+    "history": [
+      {
+        "version": "1.0.4",
+        "date": "2026-12-06",
+        "notes": "Torn buildings no longer switch back to the intact model from a distance."
+      },
+      {
+        "version": "1.0.3",
+        "date": "2026-12-06",
+        "notes": "Patched see-through gaps between torn facades and the inner structure; removed interior filler panels."
+      }
+    ]
   },
   "muto_loot": {
     "version": "1.0.0",
-    "notes": "Initial release."
+    "notes": "Initial release.",
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-12",
+        "notes": "Initial release."
+      }
+    ]
   },
   "muto_medical": {
     "version": "1.0.2",
-    "notes": "Supplies drag fix, dosimeter notification, call for help goes to doctors by default, custom death screen hook."
+    "notes": "Supplies drag fix, dosimeter notification, call for help goes to doctors by default, custom death screen hook.",
+    "history": [
+      {
+        "version": "1.0.2",
+        "date": "2026-12-12",
+        "notes": "Supplies drag fix, dosimeter notification, call for help goes to doctors by default, custom death screen hook."
+      },
+      {
+        "version": "1.0.1",
+        "date": "2026-12-12",
+        "notes": "Bug fixes."
+      },
+      {
+        "version": "1.0.0",
+        "date": "2026-12-12",
+        "notes": "Adds radiation sickness care, triage tags, body bags and burial, a death screen, starvation and stumbling. No database changes, no config keys removed."
+      }
+    ]
   },
   "muto_radiation": {
     "version": "1.0.3",
-    "notes": "Damage without muto_medical, item images, Geiger air readout, contamination"
+    "notes": "Damage without muto_medical, item images, Geiger air readout, contamination",
+    "history": [
+      {
+        "version": "1.0.3",
+        "date": "2026-12-12",
+        "notes": "Damage without muto_medical, item images, Geiger air readout, contamination"
+      },
+      {
+        "version": "1.0.2",
+        "date": "2026-12-12",
+        "notes": "Initial release."
+      }
+    ]
   },
   "muto_spores": {
     "version": "1.0.1",
-    "notes": "Initial release."
+    "notes": "Initial release.",
+    "history": [
+      {
+        "version": "1.0.1",
+        "date": "2026-12-12",
+        "notes": "Initial release."
+      }
+    ]
   },
   "muto_wreckage": {
     "version": "1.0.0",
-    "notes": "Initial release."
+    "notes": "Initial release.",
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-12",
+        "notes": "Initial release."
+      }
+    ]
   },
   "muto_zombies": {
     "version": "1.0.1",
-    "notes": "Initial release."
+    "notes": "Initial release.",
+    "history": [
+      {
+        "version": "1.0.1",
+        "date": "2026-12-12",
+        "notes": "Initial release."
+      }
+    ]
   }
 }
