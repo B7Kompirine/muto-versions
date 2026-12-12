@@ -179,9 +179,14 @@
     ]
   },
   "muto_wreckage": {
-    "version": "1.0.0",
-    "notes": "Initial release.",
+    "version": "1.0.1",
+    "notes": "Supply crate collision fixed.",
     "history": [
+      {
+        "version": "1.0.1",
+        "date": "2026-12-13",
+        "notes": "Supply crate collision fixed."
+      },
       {
         "version": "1.0.0",
         "date": "2026-12-12",
