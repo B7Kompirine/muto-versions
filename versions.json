@@ -15,6 +15,10 @@
     "version": "1.0.0",
     "notes": "Adds radiation sickness care, triage tags, body bags and burial, a death screen, starvation and stumbling. No database changes, no config keys removed."
   },
+  "muto_wreckage": {
+    "version": "1.0.0",
+    "notes": "Initial release."
+  },
   "muto_zombies": {
     "version": "1.0.1",
     "notes": "Initial release."
