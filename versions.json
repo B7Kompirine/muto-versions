@@ -12,7 +12,7 @@
     "notes": "Torn buildings no longer switch back to the intact model from a distance."
   },
   "muto_medical": {
-    "version": "1.5.1",
-    "notes": "Config comments now explain how to add your zombie script's ped models (Models, state bag, AnyNpc). No code change."
+    "version": "1.0.0",
+    "notes": "Adds radiation sickness care, triage tags, body bags and burial, a death screen, starvation and stumbling. No database changes, no config keys removed."
   }
 }
