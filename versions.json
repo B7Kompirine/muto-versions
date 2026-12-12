@@ -1,4 +1,8 @@
 {
+  "muto_infection": {
+    "version": "1.0.4",
+    "notes": "Updated to the current tested build."
+  },
   "muto_kabus": {
     "version": "1.1.0",
     "notes": "Melee weapons and fists now damage the boss; new Config.Melee"
