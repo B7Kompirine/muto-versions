@@ -1,4 +1,32 @@
 {
+  "muto_arac": {
+    "version": "1.0.0",
+    "notes": "Initial release."
+  },
+  "muto_arac_atolye": {
+    "version": "1.0.0",
+    "notes": "Initial release."
+  },
+  "muto_arac_bagaj": {
+    "version": "1.0.0",
+    "notes": "Initial release."
+  },
+  "muto_arac_parca": {
+    "version": "1.0.0",
+    "notes": "Initial release."
+  },
+  "muto_arac_sahne": {
+    "version": "1.0.0",
+    "notes": "Initial release."
+  },
+  "muto_arac_uretim": {
+    "version": "1.0.0",
+    "notes": "Initial release."
+  },
+  "muto_arac_yukseltme": {
+    "version": "1.0.0",
+    "notes": "Initial release."
+  },
   "muto_infection": {
     "version": "1.0.4",
     "notes": "Updated to the current tested build."
