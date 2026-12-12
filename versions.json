@@ -48,8 +48,8 @@
     "notes": "Bug fixes."
   },
   "muto_radiation": {
-    "version": "1.0.2",
-    "notes": "Initial release."
+    "version": "1.0.3",
+    "notes": "Damage without muto_medical, item images, Geiger air readout, contamination"
   },
   "muto_spores": {
     "version": "1.0.1",
