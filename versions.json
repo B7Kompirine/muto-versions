@@ -44,8 +44,8 @@
     "notes": "Initial release."
   },
   "muto_medical": {
-    "version": "1.0.1",
-    "notes": "Bug fixes."
+    "version": "1.0.2",
+    "notes": "Supplies drag fix, dosimeter notification, call for help goes to doctors by default, custom death screen hook."
   },
   "muto_radiation": {
     "version": "1.0.3",
