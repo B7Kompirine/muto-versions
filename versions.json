@@ -1,10 +1,10 @@
 {
   "muto_arac": {
-    "version": "2.0.0",
+    "version": "1.0.1",
     "notes": "One resource with six modules; breaking update from 1.0.0, see README",
     "history": [
       {
-        "version": "2.0.0",
+        "version": "1.0.1",
         "date": "2026-12-13",
         "notes": "One resource with six modules; breaking update from 1.0.0, see README"
       },
