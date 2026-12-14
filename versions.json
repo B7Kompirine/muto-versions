@@ -115,9 +115,14 @@
     ]
   },
   "muto_ky_legion": {
-    "version": "1.0.4",
-    "notes": "Torn buildings no longer switch back to the intact model from a distance.",
+    "version": "1.0.5",
+    "notes": "Crater rim fixes: cap sheets no longer climb facades, flattened ground caps, scene map files merged",
     "history": [
+      {
+        "version": "1.0.5",
+        "date": "2026-12-14",
+        "notes": "Crater rim fixes: cap sheets no longer climb facades, flattened ground caps, scene map files merged"
+      },
       {
         "version": "1.0.4",
         "date": "2026-12-06",
