@@ -199,6 +199,17 @@
       }
     ]
   },
+  "muto_suicide": {
+    "version": "1.0.1",
+    "notes": "Blood, 3D sound (male and female voices), kneeling arm fix, Effects config.",
+    "history": [
+      {
+        "version": "1.0.1",
+        "date": "2026-12-15",
+        "notes": "Blood, 3D sound (male and female voices), kneeling arm fix, Effects config."
+      }
+    ]
+  },
   "muto_wreckage": {
     "version": "1.0.1",
     "notes": "Supply crate collision fixed.",
