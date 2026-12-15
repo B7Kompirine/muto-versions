@@ -152,9 +152,14 @@
     ]
   },
   "muto_medical": {
-    "version": "1.0.2",
-    "notes": "Supplies drag fix, dosimeter notification, call for help goes to doctors by default, custom death screen hook.",
+    "version": "1.0.3",
+    "notes": "Fixed the body being lifted into the air or briefly standing up after a death caused by the game (script kill, fall, explosion).",
     "history": [
+      {
+        "version": "1.0.3",
+        "date": "2026-12-15",
+        "notes": "Fixed the body being lifted into the air or briefly standing up after a death caused by the game (script kill, fall, explosion)."
+      },
       {
         "version": "1.0.2",
         "date": "2026-12-12",
