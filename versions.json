@@ -152,9 +152,14 @@
     ]
   },
   "muto_medical": {
-    "version": "1.0.3",
-    "notes": "Fixed the body being lifted into the air or briefly standing up after a death caused by the game (script kill, fall, explosion).",
+    "version": "1.0.4",
+    "notes": "ESX support: replaces esx_death and esx_ambulancejob. Critical blood loss no longer turns the screen red.",
     "history": [
+      {
+        "version": "1.0.4",
+        "date": "2026-12-15",
+        "notes": "ESX support: replaces esx_death and esx_ambulancejob. Critical blood loss no longer turns the screen red."
+      },
       {
         "version": "1.0.3",
         "date": "2026-12-15",
@@ -178,9 +183,14 @@
     ]
   },
   "muto_radiation": {
-    "version": "1.0.3",
-    "notes": "Damage without muto_medical, item images, Geiger air readout, contamination",
+    "version": "1.0.4",
+    "notes": "ESX support: items usable through es_extended (install/esx_items.txt). /radzone accepts a radius in metres.",
     "history": [
+      {
+        "version": "1.0.4",
+        "date": "2026-12-15",
+        "notes": "ESX support: items usable through es_extended (install/esx_items.txt). /radzone accepts a radius in metres."
+      },
       {
         "version": "1.0.3",
         "date": "2026-12-12",
@@ -194,9 +204,14 @@
     ]
   },
   "muto_spores": {
-    "version": "1.0.1",
-    "notes": "Initial release.",
+    "version": "1.0.2",
+    "notes": "ESX support: items usable through es_extended (install/esx_items.txt). /sporezone accepts a radius in metres.",
     "history": [
+      {
+        "version": "1.0.2",
+        "date": "2026-12-15",
+        "notes": "ESX support: items usable through es_extended (install/esx_items.txt). /sporezone accepts a radius in metres."
+      },
       {
         "version": "1.0.1",
         "date": "2026-12-12",
