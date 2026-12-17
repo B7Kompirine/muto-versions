@@ -182,6 +182,17 @@
       }
     ]
   },
+  "muto_pillbox": {
+    "version": "1.0.0",
+    "notes": "Initial release.",
+    "history": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-17",
+        "notes": "Initial release."
+      }
+    ]
+  },
   "muto_radiation": {
     "version": "1.0.4",
     "notes": "ESX support: items usable through es_extended (install/esx_items.txt). /radzone accepts a radius in metres.",
