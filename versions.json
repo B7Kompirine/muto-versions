@@ -263,9 +263,14 @@
     ]
   },
   "muto_zombies": {
-    "version": "1.0.2",
-    "notes": "Longer chase memory, idle zombies wander again, close-range sight ignores props, nest zombies rise silently, nest break effect, nests work next to the player",
+    "version": "1.1.0",
+    "notes": "Adds the Maw, a jaw creature on its own ped (resource muto_maw) with its own movement set, lunging bite, roar, hit and death animations; the Prowler, a zombie that runs on all fours and leaps at its prey; and animal habitats.",
     "history": [
+      {
+        "version": "1.1.0",
+        "date": "2026-12-20",
+        "notes": "Adds the Maw, a jaw creature on its own ped (resource muto_maw) with its own movement set, lunging bite, roar, hit and death animations; the Prowler, a zombie that runs on all fours and leaps at its prey; and animal habitats."
+      },
       {
         "version": "1.0.2",
         "date": "2026-12-13",
