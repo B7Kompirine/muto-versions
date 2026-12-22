@@ -268,9 +268,14 @@
     ]
   },
   "muto_zombies": {
-    "version": "1.1.0",
-    "notes": "Adds the Maw, a jaw creature on its own ped (resource muto_maw) with its own movement set, lunging bite, roar, hit and death animations; the Prowler, a zombie that runs on all fours and leaps at its prey; and animal habitats.",
+    "version": "1.2.0",
+    "notes": "New types: rictus (new folder muto_rictus, install it too), skitter and lurcher. No more human voices on zombies, smoother maw and prowler movement, more wildlife. Players reconnect once.",
     "history": [
+      {
+        "version": "1.2.0",
+        "date": "2026-12-22",
+        "notes": "New types: rictus (new folder muto_rictus, install it too), skitter and lurcher. No more human voices on zombies, smoother maw and prowler movement, more wildlife. Players reconnect once."
+      },
       {
         "version": "1.1.0",
         "date": "2026-12-20",
