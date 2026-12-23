@@ -173,9 +173,14 @@
     ]
   },
   "muto_medical": {
-    "version": "1.0.4",
-    "notes": "ESX support: replaces esx_death and esx_ambulancejob. Critical blood loss no longer turns the screen red.",
+    "version": "1.0.5",
+    "notes": "Update for upcoming scripts: new diseases hallucination and plant poisoning, dirty cuts with a tetanus risk, any animal attack opens an animal wound.",
     "history": [
+      {
+        "version": "1.0.5",
+        "date": "2026-12-23",
+        "notes": "Update for upcoming scripts: new diseases hallucination and plant poisoning, dirty cuts with a tetanus risk, any animal attack opens an animal wound."
+      },
       {
         "version": "1.0.4",
         "date": "2026-12-15",
