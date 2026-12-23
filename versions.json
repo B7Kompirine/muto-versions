@@ -126,9 +126,14 @@
     ]
   },
   "muto_ky_legion": {
-    "version": "1.0.7",
-    "notes": "Floating tower debris over the crater's north rim fixed with Los Santos Apocalypse; compatibility patch now covers 43 files",
+    "version": "1.1.0",
+    "notes": "Small debris now loads only when you are close; compatibility files rebuilt for Los Santos Apocalypse 1.6.0 (with 1.5.2 stay on 1.0.7)",
     "history": [
+      {
+        "version": "1.1.0",
+        "date": "2026-12-23",
+        "notes": "Small debris now loads only when you are close; compatibility files rebuilt for Los Santos Apocalypse 1.6.0 (with 1.5.2 stay on 1.0.7)"
+      },
       {
         "version": "1.0.7",
         "date": "2026-12-21",
