@@ -126,9 +126,14 @@
     ]
   },
   "muto_ky_legion": {
-    "version": "1.1.0",
-    "notes": "Small debris now loads only when you are close; compatibility files rebuilt for Los Santos Apocalypse 1.6.0 (with 1.5.2 stay on 1.0.7)",
+    "version": "1.1.2",
+    "notes": "Compatibility files rebuilt for Los Santos Apocalypse 1.6.2 and 1.6.3; the crater itself is unchanged (with 1.5.2 stay on 1.0.7)",
     "history": [
+      {
+        "version": "1.1.2",
+        "date": "2026-12-25",
+        "notes": "Compatibility files rebuilt for Los Santos Apocalypse 1.6.2 and 1.6.3; the crater itself is unchanged (with 1.5.2 stay on 1.0.7)"
+      },
       {
         "version": "1.1.0",
         "date": "2026-12-23",
