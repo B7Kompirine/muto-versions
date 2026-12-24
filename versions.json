@@ -214,9 +214,14 @@
     ]
   },
   "muto_pillbox": {
-    "version": "1.0.0",
-    "notes": "Initial release.",
+    "version": "1.0.1",
+    "notes": "Ceiling collision fixes the camera clipping; loot point list added.",
     "history": [
+      {
+        "version": "1.0.1",
+        "date": "2026-12-24",
+        "notes": "Ceiling collision fixes the camera clipping; loot point list added."
+      },
       {
         "version": "1.0.0",
         "date": "2026-12-17",
